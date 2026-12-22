@@ -26,7 +26,7 @@ An MCP-based skill and memory system that routes AI coding requests to relevant 
 <td width="50%" valign="top">
 
 #### [Rove_cli](https://github.com/Burak-ML/Rove_cli)
-<sub>`Wails` · `React` · `TypeScript` — 1 star — MIT</sub>
+<sub>`Wails` · `React` · `TypeScript` — 2 stars — MIT</sub>
 
 A local-first coding agent with a shared daemon and desktop interface for sessions, terminal workflows and automations.
 
@@ -70,7 +70,7 @@ A Formula 1 data analysis app using SQL queries, a Python API and interactive dr
 <td width="50%" valign="top">
 
 #### [KeyLingo](https://github.com/Burak-ML/KeyLingo)
-<sub>`Python` · `macOS` · `DeepL API` — 2 stars — MIT</sub>
+<sub>`Python` · `macOS` · `DeepL API` — 3 stars — MIT</sub>
 
 A Python utility for translating active text between Turkish and English using global keyboard shortcuts on macOS.
 
